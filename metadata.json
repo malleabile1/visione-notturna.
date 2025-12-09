@@ -1,0 +1,8 @@
+{
+  "name": "Nocturna Vision",
+  "description": "Un'applicazione per la visione notturna digitale che utilizza filtri di amplificazione della luce e analisi AI per rilevare oggetti al buio.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
